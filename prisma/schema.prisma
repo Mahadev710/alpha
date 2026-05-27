@@ -19,4 +19,9 @@ model User{
   name String
   email String @unique
 
+  image String?
+  clerkId String @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
 }
